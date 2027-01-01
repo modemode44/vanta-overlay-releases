@@ -1,4 +1,6 @@
-# Vanta Overlay
+# Levanty Overlay
+
+Called Vanta Overlay until version 1.3.2. The download keeps its old file name.
 
 FPS, CPU and GPU usage and temperature, and RAM over your games. Nothing is injected into the game.
 
